@@ -16,7 +16,7 @@
 </head>
 <body>
 <h1>Privacy Policy for Grillguessr</h1>
-<p class="muted">Last updated: 30 September 2026</p>
+<p class="muted">Last updated: 1 December 2026</p>
 
 <p>This Privacy Policy describes how Grillguessr ("the App", "we", "us") collects, uses,
 and shares information when you use our mobile application. By using the App, you agree to
@@ -36,9 +36,19 @@ the collection and use of information in accordance with this policy.</p>
   are stored in our database (Google Firebase Firestore).</li>
   <li><strong>Advertising data.</strong> Unity LevelPlay, ironSource Ads, and Meta Audience Network may
   collect advertising identifiers, IP addresses, device information, and ad interactions. See Section 3.</li>
-  <li><strong>Device and diagnostic data.</strong> Standard technical information (device type,
-  operating system version, app version, and crash data) may be collected to keep the App
-  working reliably.</li>
+  <li><strong>Device and diagnostic data.</strong> The App records the battery level, whether the phone is charging,
+  and the connection type (Wi-Fi or mobile). It does not record the network name.
+  When the App crashes, Firebase Crashlytics sends a crash report with the device model, the Android version,
+  the app version and the app state at the crash.
+  Where GDPR applies, the App sends this data only if you allow storage on your device in the privacy choices.</li>
+  <li><strong>App usage data.</strong> Google Analytics for Firebase records which screens you open,
+  when a game or Zoom challenge starts and ends, the questions you answer, your answers, your score,
+  and how long you use the App.
+  It uses an app instance identifier and does not record your name or email.
+  Where GDPR applies, it stores this data only if you allow storage on your device in the privacy choices.
+  It never uses this data for advertising.</li>
+  <li><strong>Feedback.</strong> If you send feedback in the App, we store your text, your account identifier
+  and the app version.</li>
 </ul>
 <p>The App does not request your phone number, precise location, personal photos, or contacts.
 If you contact support, we receive your email address and the information you send.</p>
@@ -49,6 +59,7 @@ If you contact support, we receive your email address and the information you se
   <li>To display leaderboards.</li>
   <li>To show advertisements that help keep the App free.</li>
   <li>To diagnose crashes and improve performance.</li>
+  <li>To learn which features players use and where they stop playing, so we can improve the game.</li>
 </ul>
 
 <h2>3. Advertising</h2>
@@ -69,7 +80,7 @@ Older installed versions can still use Google AdMob, which processes advertising
 <h2>4. Third-Party Services</h2>
 <p>We rely on the following third-party services, each with its own privacy policy:</p>
 <ul>
-  <li>Google Firebase (Authentication &amp; Firestore) — <a href="https://firebase.google.com/support/privacy">Firebase Privacy</a></li>
+  <li>Google Firebase (Authentication, Firestore, Analytics, Crashlytics, Remote Config &amp; App Check) — <a href="https://firebase.google.com/support/privacy">Firebase Privacy</a></li>
   <li>Unity LevelPlay and ironSource Ads — <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a></li>
   <li>Meta Audience Network — <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></li>
   <li>Google User Messaging Platform — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
