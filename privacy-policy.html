@@ -16,10 +16,10 @@
 </head>
 <body>
 <h1>Privacy Policy for Grillguessr</h1>
-<p class="muted">Last updated: 11 December 2026</p>
+<p class="muted">Last updated: 14 December 2026</p>
 
 <p>This Privacy Policy describes how Grillguessr ("the App", "we", "us") collects, uses,
-and shares information when you use our mobile application. By using the App, you agree to
+and shares information when you use our mobile application for Android and iPhone. By using the App, you agree to
 the collection and use of information in accordance with this policy.</p>
 
 <h2>1. Information We Collect</h2>
@@ -29,31 +29,46 @@ the collection and use of information in accordance with this policy.</p>
   anonymous account through Firebase Authentication. This generates a random user ID that
   lets us save your game progress and scores. It is not linked to your name or email unless
   you choose to sign in.</li>
-  <li><strong>Optional sign-in information.</strong> Where account linking is available, Firebase Authentication
-  processes your email and password to create or access your account.
+  <li><strong>Optional sign-in information.</strong> Where account linking is available, you can link your account to
+  Sign in with Apple (iPhone only), Google sign-in, or an email and a password.
+  Firebase Authentication processes this information to create or access your account.
+  With Sign in with Apple, it receives an identifier for your Apple account and, at the first sign-in, the name you share with Apple. The App does not ask Apple for your email address.
+  With Google sign-in, it receives the email address and name of your Google account.
+  With an email account, it processes your email and password.
   We use your account identifier to associate your scores with your account across devices.</li>
   <li><strong>Game data.</strong> Your scores, daily-challenge results, leaderboard entries, and your answer to the question "Which brand do you love?"
-  are stored in our database (Google Firebase Firestore).</li>
+  are stored in our database (Google Firebase Firestore).
+  For the daily free plays, we store how many plays you have left, the rewarded videos you watched, your phone's time zone,
+  and the games of the last 3 days that used a play.</li>
   <li><strong>Advertising data.</strong> Unity LevelPlay, Unity Ads, ironSource Ads, and Meta Audience Network may
   collect advertising identifiers, IP addresses, device information, and ad interactions. See Section 3.</li>
   <li><strong>Device and diagnostic data.</strong> The App records the battery level, whether the phone is charging,
   and the connection type (Wi-Fi or mobile). It does not record the network name.
-  When the App crashes, Firebase Crashlytics sends a crash report with the device model, the Android version,
+  When the App crashes, Firebase Crashlytics sends a crash report with the device model, the Android or iOS version,
   the app version and the app state at the crash.
-  Where GDPR applies, the App sends this data only if you allow storage on your device in the privacy choices.</li>
+  On Android, where GDPR applies, the App sends this data only if you allow storage on your device in the privacy choices.
+  On iPhone, the App does not send this data when the phone uses a European time zone (Section 3).</li>
   <li><strong>App usage data.</strong> Google Analytics for Firebase records which screens you open,
   when a game or Zoom challenge starts and ends, the questions you answer, your answers, your score,
   and how long you use the App.
   It uses an app instance identifier and does not record your name or email.
-  Where GDPR applies, it stores this data only if you allow storage on your device in the privacy choices.
-  Where GDPR does not apply, Google Ads uses this data to measure which of our ads bring players and to decide where to show those ads.
+  On Android, where GDPR applies, it stores this data only if you allow storage on your device in the privacy choices.
+  On iPhone, it stores no data when the phone uses a European time zone (Section 3).
+  In all other cases, Google Ads uses this data to measure which of our ads bring players and to decide where to show those ads.
   The App never uses this data to personalize the ads you see.</li>
-  <li><strong>Notification data.</strong> If you allow notifications, the App stores a push token from Firebase Cloud Messaging,
+  <li><strong>Notification data.</strong> If you allow notifications, the App stores a push token
+  (from Firebase Cloud Messaging on Android, from the Apple Push Notification service on iPhone),
   your phone's region and time zone settings, the time of day you last used the App, the days on which you played in the last 30 days, your streak and your next garage car.
   We use this data only to send you game notifications at the time of day you last used the App, to tell you about a new App version or a new game record, and to measure which notifications players open.
   We record each notification we send and whether you opened it. Turn notifications off in your phone's settings to stop them.</li>
   <li><strong>Feedback.</strong> If you send feedback in the App, we store your text, your account identifier
   and the app version.</li>
+  <li><strong>Player names.</strong> If you have an account, you can choose the name that other players see in the rankings and battles:
+  a made name such as "Turbo Falcon 42", or a name you type, which we check against a list of words we do not allow.
+  If you report another player's name, we store your account identifier, theirs, and the reported name.
+  After 3 reports from different players with accounts, we replace the name with "Driver" and 4 characters of the account identifier, and that player can then pick only made names.
+  If you block a player, the list of blocked players stays on your phone and hides them from your rankings.
+  If you report a finished live battle, we store the match, your account identifier and the reason you chose.</li>
 </ul>
 <p>The App does not request your phone number, precise location, personal photos, or contacts.
 If you contact support, we receive your email address and the information you send.</p>
@@ -69,17 +84,25 @@ If you contact support, we receive your email address and the information you se
 </ul>
 
 <h2>3. Advertising</h2>
-<p>The Android app uses <strong>Unity LevelPlay</strong> to obtain advertisements from
+<p>The Android and iPhone apps use <strong>Unity LevelPlay</strong> to obtain advertisements from
 <strong>Meta Audience Network</strong>, <strong>Unity Ads</strong>, and <strong>ironSource Ads</strong>.
 These services use advertising data to select and measure advertisements and prevent fraud.
 IP addresses can indicate your approximate location.</p>
-<p>The app uses Google's User Messaging Platform to collect privacy choices where required.
+<p><strong>Android.</strong> The app uses Google's User Messaging Platform to collect privacy choices where required.
 When GDPR applies, the app requests ads only after consent for device storage and every advertising partner in your version of the App.
 You can change your choices through <strong>Settings &gt; Privacy options</strong> when this option is available.
 The app also sends sale/sharing restriction signals to LevelPlay and requests Meta Limited Data Use where supported.
 These settings do not prevent all advertising data collection.</p>
+<p><strong>iPhone.</strong> Before the first ad, the App shows Apple's question "Allow Grillguessr to track your activity across other companies' apps and websites?"
+If you tap Allow, the advertising partners can use your phone's advertising identifier.
+If you tap Ask App Not to Track, the App still shows ads, but the partners do not receive the advertising identifier.
+You can change your answer in the iPhone Settings under Privacy &amp; Security &gt; Tracking.
+The iPhone app also sends the sale/sharing restriction signal to LevelPlay.</p>
+<p>When the phone's time zone is in Europe (a time zone that starts with "Europe/", or the Canary Islands, Madeira, the Azores, Iceland or the Faroe Islands),
+the iPhone app shows no ads, does not ask Apple's tracking question, and stores no analytics or crash data.
+The App decides this from the time zone setting only, not from your location.</p>
 <p>You can reset or limit your advertising ID in your device settings.
-Google's consent service follows the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+On Android, Google's consent service follows the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
 This updated Android version does not request AdMob advertisements.
 Older installed versions can still use Google AdMob, which processes advertising identifiers, device information, and ad interactions.</p>
 
@@ -96,9 +119,11 @@ The website shows no advertisements from other companies.</p>
 <p>We rely on the following third-party services, each with its own privacy policy:</p>
 <ul>
   <li>Google Firebase (Authentication, Firestore, Analytics, Crashlytics, Remote Config &amp; App Check) — <a href="https://firebase.google.com/support/privacy">Firebase Privacy</a></li>
+  <li>Apple (Sign in with Apple and the Apple Push Notification service, on iPhone) — <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+  <li>Google Sign-In — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
   <li>Unity LevelPlay, Unity Ads, and ironSource Ads — <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a></li>
   <li>Meta Audience Network — <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></li>
-  <li>Google User Messaging Platform — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  <li>Google User Messaging Platform, on Android — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
   <li>Google AdMob in older versions — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
 </ul>
 
@@ -108,15 +133,27 @@ service providers listed above, solely to operate the App and serve advertisemen
 
 <h2 id="delete-account">6. Delete Your Grillguessr Account and Data</h2>
 <p>Uninstalling the App does not delete your account or server data. You can request deletion in two ways.</p>
-<p><strong>In the App.</strong> Where the Battle feature is available, open
-<strong>Battle &gt; Your account</strong> and tap <strong>Delete my account</strong>
-(or <strong>Delete this guest account</strong> if you never linked an email). Deletion happens immediately.</p>
+<p><strong>In the App.</strong> Open <strong>Settings &gt; Account</strong> and tap <strong>Delete my account</strong>
+(or <strong>Delete this guest account</strong> if you never linked an account). Deletion happens immediately.
+If you use Sign in with Apple or Google sign-in, the App asks you to sign in again first.
+For Sign in with Apple, the App also asks Apple to end the App's access to your Apple account.</p>
 <p><strong>Without the App.</strong> Email <strong>whichity.apps@gmail.com</strong> with the subject
 "Delete my Grillguessr account". Send it from the email address linked to your account.
 We delete the account within 30 days and confirm by reply.
 Guest accounts have no email address, so we can only locate them if you include your player identifier.</p>
-<p><strong>What we delete:</strong> your login, profile and display name, weekly ranking entries, and saved game scores, daily-challenge results and your brand answer.
-Your name in past matches is replaced with "Deleted player".</p>
+<p><strong>What we delete:</strong></p>
+<ul>
+  <li>your login, profile and display name;</li>
+  <li>your weekly ranking entries, Zoom ranking entries and Garage ranking entry;</li>
+  <li>your saved game scores, daily-challenge results, game progress and brand answer;</li>
+  <li>your daily free plays;</li>
+  <li>your Premium Grill purchase records;</li>
+  <li>your notification data (push token, region, time zone, play days and streak) and the record of notifications we sent you;</li>
+  <li>the feedback you sent in the App;</li>
+  <li>the name reports you sent or received, and the battle reports you sent.</li>
+</ul>
+<p>Your name in past matches is replaced with "Deleted player".
+We keep a marker that the account was deleted for 30 days. The marker holds no other data.</p>
 <p><strong>What we keep, and for how long:</strong></p>
 <ul>
   <li>Detailed match records: deleted automatically 30 days after the match.</li>
